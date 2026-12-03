@@ -1,0 +1,26 @@
+* {
+    margin: 0px;
+}
+
+header {
+    padding: 0em 10em 0em 10em;
+    display: flex;
+    height: fit-content;
+    background-color: black;
+}
+
+header a{
+    font-family: 'Courier New', Courier, monospace;
+    color:white;
+    margin-left: 5em;
+    margin-top: 2em;
+}
+
+.logo {
+    object-position: 0px -10px;
+    height:80px;
+}
+
+.logo:hover{
+    cursor: pointer;
+}
