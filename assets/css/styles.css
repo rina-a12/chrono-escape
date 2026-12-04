@@ -27,6 +27,10 @@ header a{
     margin-top: 2em;
 }
 
+a:hover{
+    color: var(--couleur-a)
+}
+
 .logo {
     object-position: 0px -10px;
     height:80px;
@@ -118,6 +122,10 @@ header a{
     text-align: center;
 }
 
+.salle:hover{
+    background-color: var(--couleur-b);
+}
+
 .notes {
     padding: var(--marges-centre);
     background-color: var(--couleur-a);
@@ -172,4 +180,67 @@ h1{
     font-family: 'Courier New', Courier, monospace; 
     margin-bottom: 0.25em;
     text-decoration: underline;
+}
+
+.contact{
+    background-color: var(--couleur-b);
+    height: 28em;
+    display: flex;
+    flex-wrap: wrap;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+.contact .text{
+    color:white;
+    display:block;
+    margin:auto;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    font-family: 'Arial', Arial, sans-serif;
+    text-align: center;
+}
+
+.contact h2{
+    font-weight: 800;
+    font-size: 2em;
+    text-decoration: underline;
+}
+
+footer {
+    padding: var(--marges-centre);
+    display: flex;
+    height: fit-content;
+    background-color: black;
+    height: 80px;
+}
+
+footer a{
+    font-family: 'Courier New', Courier, monospace;
+    color:white;
+    margin-left: 5em;
+    margin-top: 2em;
+}
+
+/*
+Page Missions
+*/
+
+.jauge {
+    margin: auto;
+    width: 100%;
+    max-width: 300px;
+    height: 20px;
+    background: #e5e7eb;    
+}
+
+.jauge-barre {
+    width: var(--val, 0%);
+    height: 100%;
+    background: var(--couleur-b);
+    border-radius: 0px;
+}
+
+body:has(.salle:hover) .jauge-barre{
+    background-color: var(--couleur-a);
 }
