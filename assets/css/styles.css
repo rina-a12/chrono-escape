@@ -121,17 +121,55 @@ header a{
 .notes {
     padding: var(--marges-centre);
     background-color: var(--couleur-a);
-    height: 20em;
+    height: fit-content;
     display: flex;
 }
 
 .note{
-    width:40%; 
+    width:20%; 
     height:fit-content;
     float:left;
     border-radius: var(--arrondis);
     margin: 5%;
     background-color:white;
-    padding-left: 2%;
-    padding-right: 2%;
+    display: flex;
+    font-family: 'Arial', Arial, sans-serif;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.note img{
+    height: 60px;
+    border-radius: 30px;
+    outline:0.2em solid black; 
+}
+
+.note .name{
+    margin: 4%;
+    margin-top: auto;
+    font-weight: bold;
+}
+
+.note .fraction{
+    margin:auto;
+    margin-right:0px;
+    font-weight: 900;
+    font-size: 20px;
+    color: #e5ff00;
+    background-color: black;
+    padding:2%;
+    border-radius: 10px;
+}
+
+.note .avis{
+    margin-top: 5%;
+}
+
+h1{
+    display: block; 
+    margin:auto; 
+    text-align: center; 
+    font-family: 'Courier New', Courier, monospace; 
+    margin-bottom: 0.25em;
+    text-decoration: underline;
 }
